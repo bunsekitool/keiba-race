@@ -2,7 +2,7 @@
   "date": "2026-07-19",
   "source": "EveryDB3 ecore.db (N_UMA_RACE)",
   "num_races": 35,
-  "num_finished_horses": 353,
+  "num_finished_horses": 356,
   "races": [
     {
       "rkey": "202602011201",
@@ -702,7 +702,7 @@
     },
     {
       "rkey": "202602011207",
-      "num_runners": 0,
+      "num_runners": 14,
       "sanrenpuku": [
         {
           "kumi": [
@@ -797,10 +797,10 @@
         {
           "umaban": 11,
           "bamei": "ストラニエーロ",
-          "finish": null,
-          "scratched": true,
-          "win_odds": null,
-          "popularity": 0
+          "finish": 11,
+          "scratched": false,
+          "win_odds": 44.3,
+          "popularity": 9
         },
         {
           "umaban": 12,
@@ -1294,7 +1294,7 @@
     },
     {
       "rkey": "202602011212",
-      "num_runners": 0,
+      "num_runners": 14,
       "sanrenpuku": [],
       "horses": [
         {
@@ -1404,10 +1404,10 @@
         {
           "umaban": 14,
           "bamei": "ルクスアドラー",
-          "finish": null,
-          "scratched": true,
-          "win_odds": null,
-          "popularity": 0
+          "finish": 10,
+          "scratched": false,
+          "win_odds": 33.0,
+          "popularity": 8
         }
       ]
     },
@@ -2197,7 +2197,7 @@
     },
     {
       "rkey": "202603020807",
-      "num_runners": 0,
+      "num_runners": 15,
       "sanrenpuku": [
         {
           "kumi": [
@@ -2300,10 +2300,10 @@
         {
           "umaban": 12,
           "bamei": "マイトリックスター",
-          "finish": null,
-          "scratched": true,
-          "win_odds": null,
-          "popularity": 0
+          "finish": 12,
+          "scratched": false,
+          "win_odds": 167.0,
+          "popularity": 11
         },
         {
           "umaban": 13,

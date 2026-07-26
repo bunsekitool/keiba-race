@@ -344,7 +344,7 @@
           "race_num": 7,
           "segment": "dirt1600",
           "label": "函館7R dirt1600",
-          "has_result": false
+          "has_result": true
         },
         {
           "rkey": "202602011208",
@@ -384,7 +384,7 @@
           "race_num": 12,
           "segment": "turf1200",
           "label": "函館12R turf1200",
-          "has_result": false
+          "has_result": true
         },
         {
           "rkey": "202610020802",
@@ -528,7 +528,7 @@
           "race_num": 7,
           "segment": "dirt1600",
           "label": "福島7R dirt1600",
-          "has_result": false
+          "has_result": true
         },
         {
           "rkey": "202603020808",
