@@ -5,22 +5,23 @@
   },
   "data_status": {
     "days": [
-      "2026-07-19"
+      "2026-07-19",
+      "2026-07-25"
     ],
-    "num_races_total": 35,
-    "num_races_with_result": 35,
+    "num_races_total": 70,
+    "num_races_with_result": 70,
     "results_are_demo": false,
     "warnings": []
   },
   "axis1_honmei": {
-    "n_races": 26,
-    "win_rate": 0.11538461538461539,
-    "place_rate": 0.46153846153846156,
-    "rentai_rate": 0.34615384615384615,
-    "avg_finish": 4.961538461538462,
-    "honmei_avg_market_rank": 2.0,
-    "top2_any_place_rate": 0.6538461538461539,
-    "top3_any_place_rate": 0.8076923076923077
+    "n_races": 42,
+    "win_rate": 0.21428571428571427,
+    "place_rate": 0.5952380952380952,
+    "rentai_rate": 0.47619047619047616,
+    "avg_finish": 4.142857142857143,
+    "honmei_avg_market_rank": 1.9047619047619047,
+    "top2_any_place_rate": 0.7619047619047619,
+    "top3_any_place_rate": 0.8571428571428571
   },
   "trifecta_box": {
     "unit": 100,
@@ -30,16 +31,16 @@
         "points": 1,
         "cost_per_race": 100,
         "pf": {
-          "n_races": 27,
-          "hit_rate": 0.037037037037037035,
-          "roi": 0.24074074074074073,
-          "n_roi_races": 27
+          "n_races": 43,
+          "hit_rate": 0.06976744186046512,
+          "roi": 0.4604651162790698,
+          "n_roi_races": 43
         },
         "market": {
-          "n_races": 27,
-          "hit_rate": 0.1111111111111111,
-          "roi": 0.762962962962963,
-          "n_roi_races": 27
+          "n_races": 43,
+          "hit_rate": 0.18604651162790697,
+          "roi": 1.3581395348837209,
+          "n_roi_races": 43
         }
       },
       {
@@ -47,16 +48,16 @@
         "points": 4,
         "cost_per_race": 400,
         "pf": {
-          "n_races": 27,
-          "hit_rate": 0.18518518518518517,
-          "roi": 0.5842592592592593,
-          "n_roi_races": 27
+          "n_races": 43,
+          "hit_rate": 0.23255813953488372,
+          "roi": 0.6436046511627908,
+          "n_roi_races": 43
         },
         "market": {
-          "n_races": 27,
-          "hit_rate": 0.2962962962962963,
-          "roi": 1.0592592592592593,
-          "n_roi_races": 27
+          "n_races": 43,
+          "hit_rate": 0.3953488372093023,
+          "roi": 1.15,
+          "n_roi_races": 43
         }
       },
       {
@@ -64,16 +65,16 @@
         "points": 10,
         "cost_per_race": 1000,
         "pf": {
-          "n_races": 26,
-          "hit_rate": 0.3076923076923077,
-          "roi": 0.4380769230769231,
-          "n_roi_races": 26
+          "n_races": 42,
+          "hit_rate": 0.38095238095238093,
+          "roi": 0.44285714285714284,
+          "n_roi_races": 42
         },
         "market": {
-          "n_races": 26,
-          "hit_rate": 0.5,
-          "roi": 1.0553846153846154,
-          "n_roi_races": 26
+          "n_races": 42,
+          "hit_rate": 0.5238095238095238,
+          "roi": 0.8519047619047619,
+          "n_roi_races": 42
         }
       }
     ],
@@ -85,88 +86,139 @@
     "by_segment": [
       {
         "key": "turf1600",
+        "n_races": 11,
+        "pf": {
+          "n_races": 11,
+          "hit_rate": 0.18181818181818182,
+          "roi": 0.13727272727272727,
+          "n_roi_races": 11
+        },
+        "market": {
+          "n_races": 11,
+          "hit_rate": 0.45454545454545453,
+          "roi": 0.7418181818181818,
+          "n_roi_races": 11
+        },
+        "roi_edge": -0.6045454545454545
+      },
+      {
+        "key": "turf1200",
+        "n_races": 8,
+        "pf": {
+          "n_races": 8,
+          "hit_rate": 0.125,
+          "roi": 0.23625,
+          "n_roi_races": 8
+        },
+        "market": {
+          "n_races": 8,
+          "hit_rate": 0.375,
+          "roi": 0.76875,
+          "n_roi_races": 8
+        },
+        "roi_edge": -0.5325000000000001
+      },
+      {
+        "key": "dirt1600",
+        "n_races": 8,
+        "pf": {
+          "n_races": 8,
+          "hit_rate": 0.625,
+          "roi": 0.93125,
+          "n_roi_races": 8
+        },
+        "market": {
+          "n_races": 8,
+          "hit_rate": 0.625,
+          "roi": 1.265,
+          "n_roi_races": 8
+        },
+        "roi_edge": -0.3337499999999999
+      },
+      {
+        "key": "dirt800",
         "n_races": 6,
         "pf": {
           "n_races": 6,
-          "hit_rate": 0.0,
-          "roi": 0.0,
+          "hit_rate": 0.3333333333333333,
+          "roi": 0.23333333333333334,
           "n_roi_races": 6
         },
         "market": {
           "n_races": 6,
           "hit_rate": 0.5,
-          "roi": 1.1083333333333334,
+          "roi": 0.8333333333333334,
           "n_roi_races": 6
         },
-        "roi_edge": -1.1083333333333334
-      },
-      {
-        "key": "turf1200",
-        "n_races": 5,
-        "pf": {
-          "n_races": 5,
-          "hit_rate": 0.2,
-          "roi": 0.378,
-          "n_roi_races": 5
-        },
-        "market": {
-          "n_races": 5,
-          "hit_rate": 0.4,
-          "roi": 1.004,
-          "n_roi_races": 5
-        },
-        "roi_edge": -0.626
-      },
-      {
-        "key": "dirt800",
-        "n_races": 5,
-        "pf": {
-          "n_races": 5,
-          "hit_rate": 0.2,
-          "roi": 0.168,
-          "n_roi_races": 5
-        },
-        "market": {
-          "n_races": 5,
-          "hit_rate": 0.4,
-          "roi": 0.888,
-          "n_roi_races": 5
-        },
-        "roi_edge": -0.72
-      },
-      {
-        "key": "dirt1600",
-        "n_races": 5,
-        "pf": {
-          "n_races": 5,
-          "hit_rate": 0.6,
-          "roi": 1.31,
-          "n_roi_races": 5
-        },
-        "market": {
-          "n_races": 5,
-          "hit_rate": 0.6,
-          "roi": 1.844,
-          "n_roi_races": 5
-        },
-        "roi_edge": -0.534
+        "roi_edge": -0.6000000000000001
       },
       {
         "key": "turf2000",
-        "n_races": 5,
+        "n_races": 6,
         "pf": {
-          "n_races": 5,
-          "hit_rate": 0.6,
-          "roi": 0.422,
-          "n_roi_races": 5
+          "n_races": 6,
+          "hit_rate": 0.6666666666666666,
+          "roi": 0.58,
+          "n_roi_races": 6
         },
         "market": {
-          "n_races": 5,
-          "hit_rate": 0.6,
-          "roi": 0.422,
-          "n_roi_races": 5
+          "n_races": 6,
+          "hit_rate": 0.6666666666666666,
+          "roi": 0.58,
+          "n_roi_races": 6
         },
         "roi_edge": 0.0
+      },
+      {
+        "key": "dirt1200",
+        "n_races": 3,
+        "pf": {
+          "n_races": 3,
+          "hit_rate": 0.6666666666666666,
+          "roi": 0.9566666666666667,
+          "n_roi_races": 3
+        },
+        "market": {
+          "n_races": 3,
+          "hit_rate": 0.6666666666666666,
+          "roi": 0.9566666666666667,
+          "n_roi_races": 3
+        },
+        "roi_edge": 0.0
+      },
+      {
+        "key": "turf2400",
+        "n_races": 0,
+        "pf": {
+          "n_races": 0,
+          "hit_rate": null,
+          "roi": null,
+          "n_roi_races": 0
+        },
+        "market": {
+          "n_races": 0,
+          "hit_rate": null,
+          "roi": null,
+          "n_roi_races": 0
+        },
+        "roi_edge": null
+      },
+      {
+        "key": "turf800",
+        "n_races": 0,
+        "pf": {
+          "n_races": 0,
+          "hit_rate": null,
+          "roi": null,
+          "n_roi_races": 0
+        },
+        "market": {
+          "n_races": 0,
+          "hit_rate": null,
+          "roi": null,
+          "n_roi_races": 0
+        },
+        "roi_edge": null
       }
     ],
     "by_jyo": [
@@ -220,49 +272,100 @@
           "n_roi_races": 7
         },
         "roi_edge": -1.9657142857142855
+      },
+      {
+        "key": "札幌",
+        "n_races": 6,
+        "pf": {
+          "n_races": 6,
+          "hit_rate": 0.5,
+          "roi": 0.24333333333333335,
+          "n_roi_races": 6
+        },
+        "market": {
+          "n_races": 6,
+          "hit_rate": 0.6666666666666666,
+          "roi": 0.43166666666666664,
+          "n_roi_races": 6
+        },
+        "roi_edge": -0.1883333333333333
+      },
+      {
+        "key": "新潟",
+        "n_races": 5,
+        "pf": {
+          "n_races": 5,
+          "hit_rate": 0.6,
+          "roi": 0.714,
+          "n_roi_races": 5
+        },
+        "market": {
+          "n_races": 5,
+          "hit_rate": 0.6,
+          "roi": 0.714,
+          "n_roi_races": 5
+        },
+        "roi_edge": 0.0
+      },
+      {
+        "key": "中京",
+        "n_races": 5,
+        "pf": {
+          "n_races": 5,
+          "hit_rate": 0.4,
+          "roi": 0.436,
+          "n_roi_races": 5
+        },
+        "market": {
+          "n_races": 5,
+          "hit_rate": 0.4,
+          "roi": 0.436,
+          "n_roi_races": 5
+        },
+        "roi_edge": 0.0
       }
     ],
     "note": "上位5頭三連複ボックス。差=pf回収率−市場回収率(正=モデルが市場超え)。少頭数レースは除外。"
   },
   "axis2_vs_market": {
-    "mean_rho_model": 0.3886475607399606,
-    "mean_rho_market": 0.4819335359228762,
-    "rho_edge": -0.09328597518291559,
-    "mean_agreement_spearman": 0.7934000000000001,
+    "mean_rho_model": 0.40942165851934875,
+    "mean_rho_market": 0.515144627422305,
+    "rho_edge": -0.1057229689029563,
+    "mean_agreement_spearman": 0.7715428571428572,
     "split_races": {
-      "n": 11,
-      "honmei_beats_favorite": 4,
+      "n": 18,
+      "honmei_beats_favorite": 7,
       "ties": 0,
-      "honmei_win_share": 0.36363636363636365
+      "honmei_win_share": 0.3888888888888889
     }
   },
   "axis3_edge": {
     "model_high(+2以上)": {
-      "n_horses": 81,
-      "win_rate": 0.04938271604938271,
-      "place_rate": 0.14814814814814814,
-      "tansho_roi": 0.908641975308642,
+      "n_horses": 120,
+      "win_rate": 0.05,
+      "place_rate": 0.15,
+      "tansho_roi": 1.1608333333333334,
       "roi_uses_confirmed_odds": true
     },
     "model_high(+1)": {
-      "n_horses": 57,
-      "win_rate": 0.03508771929824561,
-      "place_rate": 0.15789473684210525,
-      "tansho_roi": 0.5561403508771929,
+      "n_horses": 84,
+      "win_rate": 0.03571428571428571,
+      "place_rate": 0.16666666666666666,
+      "tansho_roi": 0.4166666666666667,
       "roi_uses_confirmed_odds": true
     },
     "neutral(0)": {
-      "n_horses": 87,
-      "win_rate": 0.10344827586206896,
-      "place_rate": 0.21839080459770116,
-      "tansho_roi": 0.9954022988505747,
+      "n_horses": 136,
+      "win_rate": 0.10294117647058823,
+      "place_rate": 0.2647058823529412,
+      "tansho_roi": 0.7338235294117647,
       "roi_uses_confirmed_odds": true
     },
     "market_high(-1以下)": {
-      "n_horses": 128,
-      "win_rate": 0.09375,
-      "place_rate": 0.3125,
-      "tansho_roi": 0.99171875,
+      "n_horses": 197,
+      "win_rate": 0.10152284263959391,
+      "place_rate": 0.29949238578680204,
+      "tansho_roi": 0.8281218274111675,
       "roi_uses_confirmed_odds": true
     }
   },
@@ -270,45 +373,45 @@
     "bins": [
       {
         "score_min": 0.0047,
-        "score_max": 0.0204,
-        "n": 70,
+        "score_max": 0.0212,
+        "n": 107,
         "win_rate": 0.0,
-        "in3_rate": 0.02857142857142857
+        "in3_rate": 0.028037383177570093
       },
       {
-        "score_min": 0.0205,
-        "score_max": 0.0391,
-        "n": 70,
-        "win_rate": 0.07142857142857142,
-        "in3_rate": 0.14285714285714285
+        "score_min": 0.0214,
+        "score_max": 0.0401,
+        "n": 107,
+        "win_rate": 0.04672897196261682,
+        "in3_rate": 0.1308411214953271
       },
       {
-        "score_min": 0.0392,
-        "score_max": 0.0796,
-        "n": 70,
-        "win_rate": 0.07142857142857142,
-        "in3_rate": 0.18571428571428572
+        "score_min": 0.0402,
+        "score_max": 0.073,
+        "n": 107,
+        "win_rate": 0.06542056074766354,
+        "in3_rate": 0.17757009345794392
       },
       {
-        "score_min": 0.08,
-        "score_max": 0.1214,
-        "n": 70,
-        "win_rate": 0.05714285714285714,
-        "in3_rate": 0.34285714285714286
+        "score_min": 0.0734,
+        "score_max": 0.1238,
+        "n": 107,
+        "win_rate": 0.09345794392523364,
+        "in3_rate": 0.34579439252336447
       },
       {
         "score_min": 0.1251,
-        "score_max": 0.3493,
-        "n": 70,
-        "win_rate": 0.17142857142857143,
-        "in3_rate": 0.4142857142857143
+        "score_max": 0.378,
+        "n": 107,
+        "win_rate": 0.18691588785046728,
+        "in3_rate": 0.48598130841121495
       },
       {
-        "score_min": 0.3497,
+        "score_min": 0.3901,
         "score_max": 0.4179,
-        "n": 3,
-        "win_rate": 0.3333333333333333,
-        "in3_rate": 0.6666666666666666
+        "n": 2,
+        "win_rate": 0.5,
+        "in3_rate": 1.0
       }
     ]
   },
@@ -316,33 +419,39 @@
     "by_segment": [
       {
         "key": "turf1600",
-        "n": 6,
-        "win_rate": 0.3333333333333333,
-        "place_rate": 0.5
+        "n": 11,
+        "win_rate": 0.36363636363636365,
+        "place_rate": 0.7272727272727273
       },
       {
         "key": "turf1200",
-        "n": 5,
-        "win_rate": 0.0,
-        "place_rate": 0.4
-      },
-      {
-        "key": "dirt800",
-        "n": 5,
-        "win_rate": 0.2,
-        "place_rate": 0.6
+        "n": 8,
+        "win_rate": 0.125,
+        "place_rate": 0.625
       },
       {
         "key": "dirt1600",
-        "n": 5,
-        "win_rate": 0.0,
-        "place_rate": 0.2
+        "n": 8,
+        "win_rate": 0.125,
+        "place_rate": 0.375
+      },
+      {
+        "key": "dirt800",
+        "n": 6,
+        "win_rate": 0.16666666666666666,
+        "place_rate": 0.6666666666666666
       },
       {
         "key": "turf2000",
-        "n": 5,
-        "win_rate": 0.0,
-        "place_rate": 0.6
+        "n": 6,
+        "win_rate": 0.16666666666666666,
+        "place_rate": 0.6666666666666666
+      },
+      {
+        "key": "dirt1200",
+        "n": 3,
+        "win_rate": 0.3333333333333333,
+        "place_rate": 0.3333333333333333
       }
     ],
     "by_jyo": [
@@ -363,6 +472,24 @@
         "n": 7,
         "win_rate": 0.0,
         "place_rate": 0.42857142857142855
+      },
+      {
+        "key": "札幌",
+        "n": 6,
+        "win_rate": 0.3333333333333333,
+        "place_rate": 0.8333333333333334
+      },
+      {
+        "key": "新潟",
+        "n": 5,
+        "win_rate": 0.4,
+        "place_rate": 0.8
+      },
+      {
+        "key": "中京",
+        "n": 5,
+        "win_rate": 0.4,
+        "place_rate": 0.8
       }
     ]
   },
@@ -372,6 +499,12 @@
       "n": 26,
       "win_rate": 0.11538461538461539,
       "place_rate": 0.46153846153846156
+    },
+    {
+      "date": "2026-07-25",
+      "n": 16,
+      "win_rate": 0.375,
+      "place_rate": 0.8125
     }
   ]
 }

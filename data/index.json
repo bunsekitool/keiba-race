@@ -1,6 +1,292 @@
 {
   "days": [
     {
+      "date": "2026-07-25",
+      "num_races": 35,
+      "races": [
+        {
+          "rkey": "202607020101",
+          "jyo_name": "中京",
+          "race_num": 1,
+          "segment": "dirt1200",
+          "label": "中京1R dirt1200",
+          "has_result": true
+        },
+        {
+          "rkey": "202607020102",
+          "jyo_name": "中京",
+          "race_num": 2,
+          "segment": "turf1200",
+          "label": "中京2R turf1200",
+          "has_result": true
+        },
+        {
+          "rkey": "202607020103",
+          "jyo_name": "中京",
+          "race_num": 3,
+          "segment": "turf2000",
+          "label": "中京3R turf2000",
+          "has_result": true
+        },
+        {
+          "rkey": "202607020104",
+          "jyo_name": "中京",
+          "race_num": 4,
+          "segment": "dirt1600",
+          "label": "中京4R dirt1600",
+          "has_result": true
+        },
+        {
+          "rkey": "202607020105",
+          "jyo_name": "中京",
+          "race_num": 5,
+          "segment": "turf1600",
+          "label": "中京5R turf1600",
+          "has_result": true
+        },
+        {
+          "rkey": "202607020106",
+          "jyo_name": "中京",
+          "race_num": 6,
+          "segment": "dirt1200",
+          "label": "中京6R dirt1200",
+          "has_result": false
+        },
+        {
+          "rkey": "202607020107",
+          "jyo_name": "中京",
+          "race_num": 7,
+          "segment": "turf2000",
+          "label": "中京7R turf2000",
+          "has_result": false
+        },
+        {
+          "rkey": "202607020108",
+          "jyo_name": "中京",
+          "race_num": 8,
+          "segment": "turf2000",
+          "label": "中京8R turf2000",
+          "has_result": false
+        },
+        {
+          "rkey": "202607020109",
+          "jyo_name": "中京",
+          "race_num": 9,
+          "segment": "dirt1200",
+          "label": "中京9R dirt1200",
+          "has_result": false
+        },
+        {
+          "rkey": "202607020110",
+          "jyo_name": "中京",
+          "race_num": 10,
+          "segment": "dirt1600",
+          "label": "中京10R dirt1600",
+          "has_result": false
+        },
+        {
+          "rkey": "202607020111",
+          "jyo_name": "中京",
+          "race_num": 11,
+          "segment": "turf1200",
+          "label": "中京11R turf1200",
+          "has_result": false
+        },
+        {
+          "rkey": "202607020112",
+          "jyo_name": "中京",
+          "race_num": 12,
+          "segment": "turf1600",
+          "label": "中京12R turf1600",
+          "has_result": false
+        },
+        {
+          "rkey": "202604020101",
+          "jyo_name": "新潟",
+          "race_num": 1,
+          "segment": "turf1600",
+          "label": "新潟1R turf1600",
+          "has_result": true
+        },
+        {
+          "rkey": "202604020102",
+          "jyo_name": "新潟",
+          "race_num": 2,
+          "segment": "dirt1200",
+          "label": "新潟2R dirt1200",
+          "has_result": true
+        },
+        {
+          "rkey": "202604020103",
+          "jyo_name": "新潟",
+          "race_num": 3,
+          "segment": "turf1600",
+          "label": "新潟3R turf1600",
+          "has_result": true
+        },
+        {
+          "rkey": "202604020104",
+          "jyo_name": "新潟",
+          "race_num": 4,
+          "segment": "dirt1200",
+          "label": "新潟4R dirt1200",
+          "has_result": true
+        },
+        {
+          "rkey": "202604020105",
+          "jyo_name": "新潟",
+          "race_num": 5,
+          "segment": "turf1600",
+          "label": "新潟5R turf1600",
+          "has_result": true
+        },
+        {
+          "rkey": "202604020106",
+          "jyo_name": "新潟",
+          "race_num": 6,
+          "segment": "turf1600",
+          "label": "新潟6R turf1600",
+          "has_result": false
+        },
+        {
+          "rkey": "202604020107",
+          "jyo_name": "新潟",
+          "race_num": 7,
+          "segment": "turf1200",
+          "label": "新潟7R turf1200",
+          "has_result": false
+        },
+        {
+          "rkey": "202604020108",
+          "jyo_name": "新潟",
+          "race_num": 8,
+          "segment": "dirt1600",
+          "label": "新潟8R dirt1600",
+          "has_result": false
+        },
+        {
+          "rkey": "202604020110",
+          "jyo_name": "新潟",
+          "race_num": 10,
+          "segment": "dirt1600",
+          "label": "新潟10R dirt1600",
+          "has_result": false
+        },
+        {
+          "rkey": "202604020111",
+          "jyo_name": "新潟",
+          "race_num": 11,
+          "segment": "turf800",
+          "label": "新潟11R turf800",
+          "has_result": false
+        },
+        {
+          "rkey": "202604020112",
+          "jyo_name": "新潟",
+          "race_num": 12,
+          "segment": "turf1200",
+          "label": "新潟12R turf1200",
+          "has_result": false
+        },
+        {
+          "rkey": "202601010101",
+          "jyo_name": "札幌",
+          "race_num": 1,
+          "segment": "dirt800",
+          "label": "札幌1R dirt800",
+          "has_result": true
+        },
+        {
+          "rkey": "202601010102",
+          "jyo_name": "札幌",
+          "race_num": 2,
+          "segment": "turf1200",
+          "label": "札幌2R turf1200",
+          "has_result": true
+        },
+        {
+          "rkey": "202601010103",
+          "jyo_name": "札幌",
+          "race_num": 3,
+          "segment": "dirt1600",
+          "label": "札幌3R dirt1600",
+          "has_result": true
+        },
+        {
+          "rkey": "202601010104",
+          "jyo_name": "札幌",
+          "race_num": 4,
+          "segment": "turf1200",
+          "label": "札幌4R turf1200",
+          "has_result": true
+        },
+        {
+          "rkey": "202601010105",
+          "jyo_name": "札幌",
+          "race_num": 5,
+          "segment": "dirt1600",
+          "label": "札幌5R dirt1600",
+          "has_result": true
+        },
+        {
+          "rkey": "202601010106",
+          "jyo_name": "札幌",
+          "race_num": 6,
+          "segment": "turf1600",
+          "label": "札幌6R turf1600",
+          "has_result": true
+        },
+        {
+          "rkey": "202601010107",
+          "jyo_name": "札幌",
+          "race_num": 7,
+          "segment": "turf1200",
+          "label": "札幌7R turf1200",
+          "has_result": false
+        },
+        {
+          "rkey": "202601010108",
+          "jyo_name": "札幌",
+          "race_num": 8,
+          "segment": "dirt1600",
+          "label": "札幌8R dirt1600",
+          "has_result": false
+        },
+        {
+          "rkey": "202601010109",
+          "jyo_name": "札幌",
+          "race_num": 9,
+          "segment": "turf1600",
+          "label": "札幌9R turf1600",
+          "has_result": false
+        },
+        {
+          "rkey": "202601010110",
+          "jyo_name": "札幌",
+          "race_num": 10,
+          "segment": "turf2400",
+          "label": "札幌10R turf2400",
+          "has_result": false
+        },
+        {
+          "rkey": "202601010111",
+          "jyo_name": "札幌",
+          "race_num": 11,
+          "segment": "turf1200",
+          "label": "札幌11R turf1200",
+          "has_result": false
+        },
+        {
+          "rkey": "202601010112",
+          "jyo_name": "札幌",
+          "race_num": 12,
+          "segment": "dirt1600",
+          "label": "札幌12R dirt1600",
+          "has_result": false
+        }
+      ]
+    },
+    {
       "date": "2026-07-19",
       "num_races": 35,
       "races": [
